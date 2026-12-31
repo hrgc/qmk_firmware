@@ -112,10 +112,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     // 移動と編集、ウィンドウ操作
     [5] = LAYOUT(
-        _______, C(KC_A), C(KC_LEFT), KC_UP,   C(KC_RGHT), KC_PGUP, _______, _______, _______, KC_NO,         KC_NO,      KC_NO,    KC_NO,         KC_NO,   _______,
-        _______, KC_HOME, KC_LEFT,    KC_DOWN, KC_RGHT,    KC_END,                             G(C(KC_LEFT)), G(KC_DOWN), G(KC_UP), G(C(KC_RGHT)), KC_LNG2, KC_LNG1,
-        _______, C(KC_Z), C(KC_X),    C(KC_C), C(KC_V),    KC_PGDN,                            KC_NO,         KC_NO,      KC_NO,    KC_NO,         KC_NO,   _______,
-                 _______, _______,    _______, _______,    _______,          _______,          _______,       _______,    _______,  _______,       _______,
+        _______, C(KC_A), C(KC_LEFT), KC_UP,   C(KC_RGHT), KC_PGUP, _______, _______, _______, KC_NO,         G(KC_LEFT), G(KC_RGHT), KC_NO,         KC_NO,   _______,
+        _______, KC_HOME, KC_LEFT,    KC_DOWN, KC_RGHT,    KC_END,                             G(C(KC_LEFT)), G(KC_DOWN), G(KC_UP),   G(C(KC_RGHT)), KC_NO,   _______,
+        _______, C(KC_Z), C(KC_X),    C(KC_C), C(KC_V),    KC_PGDN,                            C(A(KC_TAB)),  KC_NO,      KC_NO,      KC_NO,         KC_NO,   _______,
+                 _______, _______,    _______, _______,    _______,          _______,          _______,       _______,    _______,    _______,       _______,
 
         _______, _______, _______, _______, _______,
         _______, _______, _______, _______, _______,
