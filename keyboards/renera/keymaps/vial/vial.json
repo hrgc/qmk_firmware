@@ -3,6 +3,78 @@
   "vendorId": "0x4144",
   "productId": "0x0021",
   "lighting": "none",
+  "customKeycodes": [
+    {
+      "shortName": "US/JIS",
+      "title": "Switch output between US and JIS host layout.",
+      "name": "JIS_TOGG"
+    },
+    {
+      "shortName": "Excel\nMode",
+      "title": "Toggle Excel layer.",
+      "name": "XL_TOGG"
+    },
+    {
+      "shortName": "Edit\n(a)",
+      "title": "Excel: edit cell from the end.",
+      "name": "XL_EDIT"
+    },
+    {
+      "shortName": "Edit\n(i)",
+      "title": "Excel: edit cell from the start.",
+      "name": "XL_INS"
+    },
+    {
+      "shortName": "Del Row\n(dd)",
+      "title": "Excel: press twice to delete rows.",
+      "name": "XL_DD"
+    },
+    {
+      "shortName": "Top\n(g/G)",
+      "title": "Excel: go to top. With Shift, go to end.",
+      "name": "XL_GOTO"
+    },
+    {
+      "shortName": "Ins Row\n(o/O)",
+      "title": "Excel: insert row below. With Shift, above.",
+      "name": "XL_OPEN"
+    },
+    {
+      "shortName": "( )",
+      "title": "Type () and move inside.",
+      "name": "PR_PAREN"
+    },
+    {
+      "shortName": "{ }",
+      "title": "Type {} and move inside.",
+      "name": "PR_CURLY"
+    },
+    {
+      "shortName": "[ ]",
+      "title": "Type [] and move inside.",
+      "name": "PR_BRACK"
+    },
+    {
+      "shortName": "\" \"",
+      "title": "Type \"\" and move inside.",
+      "name": "PR_DQUOT"
+    },
+    {
+      "shortName": "Select\n(v/V)",
+      "title": "Excel: toggle selection mode. With Shift, select rows.",
+      "name": "XL_VIS"
+    },
+    {
+      "shortName": "<=",
+      "title": "Type <=",
+      "name": "SY_LE"
+    },
+    {
+      "shortName": ">=",
+      "title": "Type >=",
+      "name": "SY_GE"
+    }
+  ],
   "matrix": {
     "rows": 8,
     "cols": 6
