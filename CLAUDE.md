@@ -6,7 +6,7 @@ geek-rabb1tさんの vial-qmk(`gr_master`)をもとに、キーボード futaba 
 ## ルール
 
 - 頼まれない限り、push もプルリクエストの作成もしない。
-- 編集対象は futaba のみ。それ以外のキーボードは `C:\Users\dev\projects\qmk_firmware`(元のQMK、`master` ブランチ)で編集する。
+- 編集対象は futaba のみ。それ以外のキーボードは `C:\Users\dev\projects\keyboards\qmk_firmware`(元のQMK、`master` ブランチ)で編集する。
 - `master` を `futaba` にマージしない(別系統で差分が大きい)。
 - このフォルダーは `qmk_firmware` の git worktree。ブランチは `futaba` のまま使う。
 
@@ -29,7 +29,7 @@ keymap.c の LAYOUT には、通常のキーに加えて、物理キーではな
 
 ビルド(QMK MSYS のターミナルで実行):
 
-    cd /c/Users/dev/projects/vial-qmk-futaba
+    cd /c/Users/dev/projects/keyboards/vial-qmk-futaba
     qmk compile -kb geek_rabb1t/futaba -km vial -j 6
 
 - 必ずこのフォルダーに移動してから実行する(`qmk` は別フォルダーの QMK を対象にすることがある)。
@@ -41,7 +41,7 @@ keymap.c の LAYOUT には、通常のキーに加えて、物理キーではな
 Claude の Bash ツールから実行する場合は、ログインシェル内で `USERPROFILE` が消えるため、中で設定し直す。
 時間がかかるのでバックグラウンドで実行する。起動時に出る `Could not determine home directory` は、設定前の表示なので無視してよい:
 
-    MSYSTEM=MINGW64 /c/QMK_MSYS/usr/bin/bash.exe -lc 'export USERPROFILE="C:\\Users\\dev"; cd /c/Users/dev/projects/vial-qmk-futaba && qmk compile -kb geek_rabb1t/futaba -km vial -j 6'
+    MSYSTEM=MINGW64 /c/QMK_MSYS/usr/bin/bash.exe -lc 'export USERPROFILE="C:\\Users\\dev"; cd /c/Users/dev/projects/keyboards/vial-qmk-futaba && qmk compile -kb geek_rabb1t/futaba -km vial -j 6'
 
 ## 相手の更新を取り込む
 
