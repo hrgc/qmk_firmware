@@ -31,7 +31,7 @@ keymap.c は futaba(`../vial-qmk-futaba`)から移植した。futaba との違�
 
 ビルド(QMK MSYS のターミナルで実行):
 
-    cd /c/Users/dev/projects/vial-qmk-renera
+    cd /c/Users/dev/projects/keyboards/vial-qmk-renera
     qmk compile -kb renera -km vial -j 6
 
 - 必ずこのフォルダーに移動してから実行する。
@@ -40,7 +40,7 @@ keymap.c は futaba(`../vial-qmk-futaba`)から移植した。futaba との違�
 
 Claude の Bash ツールから実行する場合(バックグラウンドで):
 
-    MSYSTEM=MINGW64 /c/QMK_MSYS/usr/bin/bash.exe -lc 'export USERPROFILE="C:\\Users\\dev"; cd /c/Users/dev/projects/vial-qmk-renera && qmk compile -kb renera -km vial -j 6'
+    MSYSTEM=MINGW64 /c/QMK_MSYS/usr/bin/bash.exe -lc 'export USERPROFILE="C:\\Users\\dev"; cd /c/Users/dev/projects/keyboards/vial-qmk-renera && qmk compile -kb renera -km vial -j 6'
 
 ## 相手の更新を取り込む
 
