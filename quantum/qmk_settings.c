@@ -264,8 +264,13 @@ bool get_permissive_hold(uint16_t keycode, keyrecord_t *record) {
     return QS.tapping & 1;
 }
 
+// キーマップ側で、キーごとに判定を変えるためのフック。
+__attribute__((weak)) bool qs_hold_on_other_key_press_user(uint16_t keycode, bool setting) {
+    return setting;
+}
+
 bool get_hold_on_other_key_press(uint16_t keycode, keyrecord_t *record) {
-    return !(QS.tapping & 2);
+    return qs_hold_on_other_key_press_user(keycode, !(QS.tapping & 2));
 }
 
 uint16_t get_quick_tap_term(uint16_t keycode, keyrecord_t *record) {

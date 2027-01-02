@@ -149,6 +149,7 @@ int qmk_settings_get(uint16_t qsid, void *setting, size_t maxsz);
 int qmk_settings_set(uint16_t qsid, const void *setting, size_t maxsz);
 
 uint16_t qs_get_tapping_term(uint16_t keycode, keyrecord_t *record);
+bool qs_hold_on_other_key_press_user(uint16_t keycode, bool setting);
 
 extern qmk_settings_t QS;
 
