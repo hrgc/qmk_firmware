@@ -453,6 +453,19 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
  * 起動時の設定
  * ------------------------------------------------------------------------- */
 
+// 次の兼用キーだけは、別のキーを押した時点で長押しにする(Hold On Other Key Press)。
+// SpaceやBackSpaceなど、単押しの直後に文字を打つキーは誤爆しやすいので、Vialの設定に従う。
+bool qs_hold_on_other_key_press_user(uint16_t keycode, bool setting) {
+    switch (keycode) {
+        case LCTL_T(KC_DEL):
+        case LT(2, KC_TAB):
+            return true;
+    }
+    // Shiftの兼用キー(Esc、Enter)
+    if (IS_QK_MOD_TAP(keycode) && (QK_MOD_TAP_GET_MODS(keycode) & 0x0F) == MOD_LSFT) return true;
+    return setting;
+}
+
 static bool settings_were_reset = false;
 
 // 新しいファームウェアの初回起動では、この直後にVialの設定が初期化される。
